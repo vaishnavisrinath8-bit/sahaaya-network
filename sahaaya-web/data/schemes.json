@@ -1,0 +1,123 @@
+{
+  "datasetNotice": "Informational summary only. Eligibility, benefit amounts, and application deadlines are governed exclusively by official government notifications. Sahaaya Network does not guarantee eligibility or submit applications.",
+  "categories": [
+    "All",
+    "Farmer Income Support",
+    "Crop Insurance",
+    "Agricultural Credit",
+    "Dairy & Livestock",
+    "Rural Employment"
+  ],
+  "schemes": [
+    {
+      "id": "scheme-pm-kisan",
+      "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "category": "Farmer Income Support",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "statusNote": "Active Central Sector Scheme (verify latest guidelines on portal)",
+      "summary": "Provides income support to eligible landholding farmer families across India, subject to exclusion criteria.",
+      "benefitSummary": "Direct benefit transfer as notified by the Government of India (check official portal for current installment terms).",
+      "eligibility": [
+        "Landholding farmer families with cultivable landholding in their names (subject to state/UT land records).",
+        "Subject to official exclusion categories (e.g., institutional landholders, certain income-tax payers, constitutional post holders)."
+      ],
+      "documents": [
+        "Landholding / RoR (Record of Rights) papers",
+        "Bank account details linked with DBT",
+        "Identity verification as required by the portal (e-KYC)"
+      ],
+      "deadline": "Ongoing registration / e-KYC cycles (verify on official portal)",
+      "sourceName": "PM-KISAN Official Portal",
+      "sourceUrl": "https://pmkisan.gov.in/",
+      "lastVerifiedLabel": "Reference summary — verify live status on official portal"
+    },
+    {
+      "id": "scheme-pmfby",
+      "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "category": "Crop Insurance",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "statusNote": "Seasonal enrollment (Kharif & Rabi cut-off dates vary by state)",
+      "summary": "Crop insurance scheme providing financial support to farmers suffering crop loss/damage from unforeseen natural calamities, pests, and diseases.",
+      "benefitSummary": "Insurance coverage for notified crops in notified areas against yield loss and localized calamities.",
+      "eligibility": [
+        "Farmers (including sharecroppers and tenant farmers) growing notified crops in notified areas.",
+        "Enrollment is voluntary for loanee and non-loanee farmers (verify current state notification)."
+      ],
+      "documents": [
+        "Land possession / tenancy / sharecropper agreement",
+        "Sowing certificate or crop declaration",
+        "Bank passbook / account details for claim settlement"
+      ],
+      "deadline": "Seasonal cut-off dates notified by State Governments each Kharif/Rabi season",
+      "sourceName": "PMFBY Official Portal",
+      "sourceUrl": "https://pmfby.gov.in/",
+      "lastVerifiedLabel": "Reference summary — check state seasonal notification"
+    },
+    {
+      "id": "scheme-kcc",
+      "name": "Kisan Credit Card (KCC) — Crop, Fisheries & Animal Husbandry",
+      "category": "Agricultural Credit",
+      "ministry": "Ministry of Finance / Ministry of Agriculture / DAHD",
+      "statusNote": "Available through scheduled commercial banks, RRBs, and cooperative banks",
+      "summary": "Provides timely short-term credit for crop cultivation, post-harvest needs, and working capital for dairy, livestock, and fisheries.",
+      "benefitSummary": "Revolving credit limit assessed by the lending bank based on cropping pattern or animal unit scale; interest subvention subject to RBI/GoI norms.",
+      "eligibility": [
+        "Individual or joint farmers, tenant farmers, oral lessees, and SHGs/JLGs.",
+        "Dairy farmers, poultry, sheep/goat, and fisheries farmers meeting bank KYC and activity norms."
+      ],
+      "documents": [
+        "Completed KCC application form",
+        "Identity and address proof (as per bank KYC norms)",
+        "Landholding records or animal/dairy unit ownership proof"
+      ],
+      "deadline": "Open year-round at participating bank branches and CSCs",
+      "sourceName": "MyScheme / Jansamarth / RBI Reference",
+      "sourceUrl": "https://www.myscheme.gov.in/",
+      "lastVerifiedLabel": "Reference summary — confirm terms with lending bank"
+    },
+    {
+      "id": "scheme-ahidf",
+      "name": "Animal Husbandry Infrastructure Development Fund (AHIDF)",
+      "category": "Dairy & Livestock",
+      "ministry": "Department of Animal Husbandry & Dairying (DAHD)",
+      "statusNote": "Project-based credit-linked scheme (check active portal window)",
+      "summary": "Supports investments in dairy processing, value addition, cattle feed plants, and breed multiplication infrastructure.",
+      "benefitSummary": "Interest subvention and credit guarantee support for eligible projects as per official DAHD guidelines.",
+      "eligibility": [
+        "Farmer Producer Organizations (FPOs), MSMEs, Section 8 companies, private companies, and individual entrepreneurs.",
+        "Requires a viable Detailed Project Report (DPR) appraised by a scheduled bank."
+      ],
+      "documents": [
+        "Detailed Project Report (DPR)",
+        "Entity registration / entrepreneur KYC documents",
+        "Land/lease documentation for project site"
+      ],
+      "deadline": "Check Udyami Mitra / AHIDF portal for active submission windows",
+      "sourceName": "DAHD AHIDF Portal",
+      "sourceUrl": "https://ahidf.udyamimitra.in/",
+      "lastVerifiedLabel": "Reference summary — verify active guidelines on DAHD portal"
+    },
+    {
+      "id": "scheme-mgnrega",
+      "name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+      "category": "Rural Employment",
+      "ministry": "Ministry of Rural Development",
+      "statusNote": "Statutory demand-driven wage employment scheme",
+      "summary": "Provides guaranteed days of unskilled manual wage employment in a financial year to rural households whose adult members volunteer to do so.",
+      "benefitSummary": "State-notified daily wage rates and asset creation (e.g., water conservation, rural connectivity, individual farm works for eligible categories).",
+      "eligibility": [
+        "Adult members of a rural household willing to do unskilled manual work.",
+        "Must apply for a Job Card through the local Gram Panchayat."
+      ],
+      "documents": [
+        "Application for Job Card at Gram Panchayat",
+        "Household adult member details and local residence proof",
+        "Bank or Post Office account for wage payments"
+      ],
+      "deadline": "Demand-based throughout the financial year",
+      "sourceName": "NREGA Official Portal",
+      "sourceUrl": "https://nrega.nic.in/",
+      "lastVerifiedLabel": "Reference summary — verify wage rates at Gram Panchayat / portal"
+    }
+  ]
+}
