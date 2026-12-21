@@ -1,0 +1,156 @@
+{
+  "datasetNotice": "Sample informational dataset for Phase 1 demonstration. Agricultural practices vary by soil, climate, and district. Always consult your local Krishi Vigyan Kendra (KVK) or state agriculture officer before making high-impact decisions.",
+  "categories": [
+    "All",
+    "Crops",
+    "Farming Guidance",
+    "Livestock",
+    "Dairy Farming"
+  ],
+  "items": [
+    {
+      "id": "agri-crop-paddy",
+      "title": "Kharif Paddy (Rice) General Cultivation Overview",
+      "category": "Crops",
+      "season": "Kharif (June – November)",
+      "isSample": true,
+      "summary": "General overview of nursery preparation, transplanting spacing, and water management for Kharif paddy.",
+      "guidance": [
+        "Select certified, region-adapted varieties recommended by your local KVK or State Agricultural University.",
+        "Maintain shallow water (2–5 cm) during active tillering; avoid continuous deep flooding where drainage is possible.",
+        "Apply fertilizers based on a Soil Health Card rather than fixed blanket doses."
+      ],
+      "caution": "Do not apply pesticides without verifying pest thresholds with a local agronomist.",
+      "sourceName": "ICAR / Farmer's Portal (General Reference)",
+      "sourceUrl": "https://farmer.gov.in/"
+    },
+    {
+      "id": "agri-crop-wheat",
+      "title": "Rabi Wheat Timely Sowing & Irrigation Stages",
+      "category": "Crops",
+      "season": "Rabi (November – April)",
+      "isSample": true,
+      "summary": "Key critical irrigation stages and seed-treatment practices for Rabi wheat.",
+      "guidance": [
+        "Timely sowing in November helps avoid terminal heat stress during grain filling.",
+        "Crown Root Initiation (CRI), typically 20–25 days after sowing, is a critical irrigation stage.",
+        "Use recommended seed treatment against loose smut and termite risk as advised locally."
+      ],
+      "caution": "Exact sowing dates and seed rates depend on agro-climatic zone.",
+      "sourceName": "ICAR-IIWBR (General Reference)",
+      "sourceUrl": "https://iiwbr.icar.gov.in/"
+    },
+    {
+      "id": "agri-crop-pulses",
+      "title": "Pulses (Tur / Moong / Chana) Soil & Intercropping Basics",
+      "category": "Crops",
+      "season": "Kharif / Rabi",
+      "isSample": true,
+      "summary": "Low-water pulse cultivation and nitrogen-fixation benefits in crop rotation.",
+      "guidance": [
+        "Pulses help fix atmospheric nitrogen when paired with Rhizobium seed inoculation.",
+        "Avoid waterlogging; choose well-drained loamy soils.",
+        "Intercropping pulses with cereals or oilseeds can reduce single-crop weather risk."
+      ],
+      "caution": "Verify pod-borer management locally before spraying.",
+      "sourceName": "NFSM Pulses Reference",
+      "sourceUrl": "https://www.nfsm.gov.in/"
+    },
+    {
+      "id": "agri-guide-soil",
+      "title": "Soil Health Card & Balanced Nutrient Management",
+      "category": "Farming Guidance",
+      "season": "Year-round",
+      "isSample": true,
+      "summary": "How soil testing helps farmers optimize urea, DAP, potash, and organic manure usage.",
+      "guidance": [
+        "Collect soil samples after harvest and before sowing from multiple spots at 15 cm depth.",
+        "Use Soil Health Card recommendations to balance N, P, K, and micronutrients like zinc or boron.",
+        "Combine chemical fertilizers with well-decomposed farmyard manure or compost to protect soil structure."
+      ],
+      "caution": "Over-application of nitrogen increases pest susceptibility and input cost.",
+      "sourceName": "Soil Health Card Portal",
+      "sourceUrl": "https://soilhealth.dac.gov.in/"
+    },
+    {
+      "id": "agri-guide-water",
+      "title": "Micro-Irrigation (Drip & Sprinkler) Planning",
+      "category": "Farming Guidance",
+      "season": "Year-round",
+      "isSample": true,
+      "summary": "Water-saving irrigation practices for horticulture, vegetables, and water-scarce blocks.",
+      "guidance": [
+        "Drip irrigation delivers water directly to the root zone, reducing evaporation loss.",
+        "Check water quality and install appropriate sand/screen filters to prevent emitter clogging.",
+        "Explore state horticulture or PMKSY Per Drop More Crop subsidies before purchasing equipment."
+      ],
+      "caution": "Subsidy rates and vendor empanelment vary by state.",
+      "sourceName": "PMKSY Official Portal",
+      "sourceUrl": "https://pmksy.gov.in/"
+    },
+    {
+      "id": "agri-live-vaccination",
+      "title": "Preventive Livestock Vaccination & Deworming Schedule",
+      "category": "Livestock",
+      "season": "Pre-monsoon & Seasonal",
+      "isSample": true,
+      "summary": "Routine preventive care practices to protect cattle, buffaloes, and goats from common infections.",
+      "guidance": [
+        "Follow district veterinary schedules for Foot-and-Mouth Disease (FMD), Hemorrhagic Septicemia (HS), and Black Quarter (BQ).",
+        "Deworm calves and adult animals periodically as advised by a veterinary officer.",
+        "Isolate newly purchased animals for 2–3 weeks before mixing with the existing herd."
+      ],
+      "caution": "Never administer antibiotics or vaccines without veterinary guidance.",
+      "sourceName": "Department of Animal Husbandry & Dairying",
+      "sourceUrl": "https://dahd.nic.in/"
+    },
+    {
+      "id": "agri-live-goat",
+      "title": "Small-Scale Goat Rearing Housing & Shelter Basics",
+      "category": "Livestock",
+      "season": "Year-round",
+      "isSample": true,
+      "summary": "Dry, ventilated housing and clean feeding practices for small ruminant keepers.",
+      "guidance": [
+        "Keep goat sheds dry, elevated, and well-ventilated to prevent respiratory and hoof issues.",
+        "Provide clean drinking water and elevated feeders to avoid parasite contamination from floor feeding.",
+        "Maintain basic records of breeding, kidding, and vaccinations."
+      ],
+      "caution": "Breed selection should match local climate and fodder availability.",
+      "sourceName": "ICAR-CIRG (General Reference)",
+      "sourceUrl": "https://cirg.icar.gov.in/"
+    },
+    {
+      "id": "agri-dairy-housing",
+      "title": "Small Dairy Unit: Shed Hygiene, Fodder & Clean Milk Production",
+      "category": "Dairy Farming",
+      "season": "Year-round",
+      "isSample": true,
+      "summary": "Core operational practices for starting a 2–5 animal dairy unit sustainably.",
+      "guidance": [
+        "Ensure non-slip flooring, proper drainage slope, and shade to reduce heat stress in milch animals.",
+        "Balance daily rations with green fodder, dry fodder, concentrate feed, and mineral mixture.",
+        "Wash udder and hands with clean water before milking, and deliver milk promptly to a collection center or chilling unit."
+      ],
+      "caution": "Profitability depends heavily on local fodder cost, milk procurement rates, and animal health.",
+      "sourceName": "NDDB Dairy Knowledge Reference",
+      "sourceUrl": "https://www.nddb.coop/"
+    },
+    {
+      "id": "agri-dairy-fodder",
+      "title": "Green Fodder Planning for Dairy Animals",
+      "category": "Dairy Farming",
+      "season": "Kharif / Rabi",
+      "isSample": true,
+      "summary": "Reducing purchased concentrate expenses by growing seasonal green fodder.",
+      "guidance": [
+        "Plan year-round fodder using seasonal crops (e.g., maize/sorghum in Kharif, berseem/oats in Rabi) or perennial Napier grass.",
+        "Chaff green and dry fodder together to reduce wastage and improve intake.",
+        "Conserve surplus green fodder as silage or hay for dry summer months."
+      ],
+      "caution": "Avoid feeding immature sorghum under drought stress due to HCN toxicity risk.",
+      "sourceName": "NDDB Fodder Management Reference",
+      "sourceUrl": "https://www.nddb.coop/"
+    }
+  ]
+}

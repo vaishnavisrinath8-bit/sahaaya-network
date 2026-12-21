@@ -1,0 +1,30 @@
+{
+  "datasetNotice": "All financial calculators produce illustrative estimates in INR based strictly on the numbers you enter. Sahaaya Network does not provide financial advice or guarantee profits, savings, or loan approvals.",
+  "literacyTips": [
+    {
+      "id": "fin-tip-1",
+      "title": "Separate Household & Farm/Dairy Cashflows",
+      "summary": "Tracking farm or dairy expenses separately from family household spending makes it easier to see whether an activity is generating a surplus."
+    },
+    {
+      "id": "fin-tip-2",
+      "title": "Keep an Emergency Buffer Before Taking Credit",
+      "summary": "Unexpected veterinary bills or delayed payments can strain loan repayments. Aim to set aside a small monthly emergency reserve."
+    },
+    {
+      "id": "fin-tip-3",
+      "title": "Never Share OTPs, PINs, or Bank Passwords",
+      "summary": "No government scheme or bank representative requires your ATM PIN, UPI PIN, or OTP to release scheme benefits."
+    }
+  ],
+  "dairyDefaults": {
+    "animalCount": 2,
+    "animalCostPerUnitInr": 65000,
+    "shedAndEquipmentInr": 35000,
+    "monthlyFeedPerAnimalInr": 4500,
+    "monthlyMiscInr": 2500,
+    "dailyMilkLitresPerAnimal": 10,
+    "milkPricePerLitreInr": 42,
+    "milkingDaysPerMonth": 30
+  }
+}

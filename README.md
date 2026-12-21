@@ -322,11 +322,19 @@ The project focuses on:
 
 📌 Project Status
 
-Development in progress.
+Phase 1 (Foundation & Core Website) implemented in `sahaaya-web/`.
 
-This repository represents an evolving hackathon project. Features described as planned or under development should not be interpreted as completed or production-ready.
+- Implemented: Landing page, User Dashboard (with unified search & local activity), Agriculture Assistance, Government Schemes, Financial Intelligence (4 INR calculators), and Document Assistance checklists.
+- Planned for Phase 2: Official Open Agentic Web browser runtime integration (`runtime/`), `.hocon` / `.network.json`, `agent-manifest.json`, and cross-website peer collaboration.
 
-The deployed application, public network description, external agent integrations, and conformance results will be documented here as they become available.
+Run locally from `sahaaya-app`:
+
+```powershell
+npm test
+npm run serve
+```
+
+The deployed application, public network description, external agent integrations, and conformance results will be documented here as Phase 2+ are completed.
 
 ---
 

@@ -1,0 +1,86 @@
+{
+  "datasetNotice": "General preparation checklists for rural services and schemes. Do NOT enter Aadhaar numbers, PAN numbers, bank account numbers, or passwords into Sahaaya Network.",
+  "categories": [
+    {
+      "id": "doc-cat-dairy",
+      "name": "Starting a Small Dairy Unit (Bank / Scheme Readiness)",
+      "description": "Typical documents requested when preparing a dairy loan or allied-activity scheme application.",
+      "items": [
+        {
+          "id": "doc-dairy-1",
+          "label": "Identity & Local Address Proof (kept safely with you, not entered here)",
+          "guidance": "Carry original and photocopies when visiting the bank branch or Common Service Centre (CSC)."
+        },
+        {
+          "id": "doc-dairy-2",
+          "label": "Active Bank Passbook / Account Confirmation",
+          "guidance": "Ensure your bank account is active and DBT-enabled if applying for interest subvention or subsidies."
+        },
+        {
+          "id": "doc-dairy-3",
+          "label": "Shed / Land Ownership or Lease Agreement",
+          "guidance": "Proof of space where animals will be housed, along with water and fodder access."
+        },
+        {
+          "id": "doc-dairy-4",
+          "label": "Simple Cost & Milk-Yield Estimate Sheet",
+          "guidance": "Use Sahaaya's Dairy Business Cost Estimator to prepare an illustrative monthly cashflow summary."
+        },
+        {
+          "id": "doc-dairy-5",
+          "label": "Dairy Cooperative / Milk Collection Acceptance Note (if applicable)",
+          "guidance": "Helps demonstrate a local buyer or dairy union channel for daily milk sales."
+        }
+      ]
+    },
+    {
+      "id": "doc-cat-kcc",
+      "name": "Kisan Credit Card (KCC) General Checklist",
+      "description": "Common paperwork needed before visiting a bank branch or CSC for a KCC application.",
+      "items": [
+        {
+          "id": "doc-kcc-1",
+          "label": "Bank's KCC Application Form",
+          "guidance": "Available free at scheduled commercial banks, RRBs, cooperative banks, or CSCs."
+        },
+        {
+          "id": "doc-kcc-2",
+          "label": "Landholding Record (RoR / Khatauni) or Tenant Declaration",
+          "guidance": "Required for crop-based limits; allied-activity KCC requires unit ownership details."
+        },
+        {
+          "id": "doc-kcc-3",
+          "label": "Passport-size Photographs",
+          "guidance": "Keep 2–3 recent photographs ready for the bank file."
+        },
+        {
+          "id": "doc-kcc-4",
+          "label": "Existing Loan Clearance / No-Dues Details (if applicable)",
+          "guidance": "Inform the bank of any existing agricultural credit to avoid duplicate limits."
+        }
+      ]
+    },
+    {
+      "id": "doc-cat-pmfby",
+      "name": "Crop Insurance (PMFBY) Seasonal Checklist",
+      "description": "Preparation steps before your state's Kharif or Rabi enrollment cut-off date.",
+      "items": [
+        {
+          "id": "doc-pmfby-1",
+          "label": "Land Possession or Sharecropper / Lease Proof",
+          "guidance": "Verify exact survey/khasra numbers match your sown crop area."
+        },
+        {
+          "id": "doc-pmfby-2",
+          "label": "Sowing Declaration / Patwari / Village Officer Certificate",
+          "guidance": "Confirm notified crop name for your Gram Panchayat or Tehsil."
+        },
+        {
+          "id": "doc-pmfby-3",
+          "label": "Bank Account Passbook Copy",
+          "guidance": "Needed for premium receipt and direct claim payout."
+        }
+      ]
+    }
+  ]
+}
