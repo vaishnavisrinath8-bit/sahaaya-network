@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/assistant.css" />
 </head>
 <body>
   <header class="site-header">
@@ -35,6 +36,40 @@
     <p class="muted">Loading Sahaaya Network…</p>
   </main>
 
+  <section id="assistant" class="container assistant" aria-labelledby="assistant-heading">
+    <div class="assistant-header-card">
+      <span class="pill pill-phase2">Phase 2 · Open Agentic Web Runtime</span>
+      <h2 id="assistant-heading" style="margin-top:0.5rem;">Ask Sahaaya Network Assistant</h2>
+      <p class="assistant-note">
+        Runs the official Open Agentic Web browser runtime in your browser with your own LLM provider key
+        (<strong>⚙ AI model settings</strong> below). Your API key is sent only to your chosen provider and never to external peer websites.
+        External peer calls (NetTriage, Agent Atlas) require your explicit approval on a consent card before contact.
+      </p>
+      <p id="assistant-status" class="assistant-status" role="status">
+        Connecting the official browser runtime… If this message stays, the Phase 1 rural tools above remain usable.
+      </p>
+    </div>
+
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+
+    <details class="trace-panel">
+      <summary>Live Runtime Execution Feed (<span id="agent-trace-count">0</span> events)</summary>
+      <p class="muted" style="font-size:0.84rem;margin:0.4rem 0 0;">
+        Displays real events emitted by the official runtime's <code>TraceBus</code> and consent handler. No simulated events are shown.
+      </p>
+      <ul id="agent-trace-feed" class="trace-list">
+        <li class="trace-item muted">No runtime execution events recorded yet.</li>
+      </ul>
+    </details>
+  </section>
+
   <footer class="site-footer">
     <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
       <div>
@@ -50,5 +85,6 @@
   </footer>
 
   <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./site.js"></script>
 </body>
 </html>

@@ -1,0 +1,90 @@
+{
+  "brand": "Sahaaya Network Assistant",
+  "networks": [
+    {
+      "name": "sahaaya_network",
+      "front_man": "sahaaya_orchestrator",
+      "hocon": "./sahaaya_network.network.json",
+      "description": "Coordinate rural assistance across agriculture guidance, government scheme references, illustrative INR financial calculators, and privacy-safe document checklists.",
+      "tags": [
+        "agentified-website",
+        "rural-intelligence",
+        "agriculture",
+        "government-schemes",
+        "financial-literacy"
+      ],
+      "sample_queries": [
+        "I want to start a small 2-animal dairy unit. Give me farming guidance, relevant schemes, an illustrative cost estimate, and a document checklist.",
+        "Which government schemes cover crop insurance or agricultural credit?",
+        "Calculate a monthly budget for ₹20,000 income, ₹6,500 food, ₹2,500 housing, ₹4,000 farming inputs, and ₹2,000 other expenses.",
+        "My internet connection is failing when opening a government portal. Can NetTriage help troubleshoot?",
+        "Can you submit my PM-KISAN application or approve a bank loan for me?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://nettriage.nettriage.workers.dev",
+    "https://agent-atlas-phi.vercel.app"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers after explicit visitor consent, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "sahaaya_network",
+    "front_man": "sahaaya_orchestrator",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1b5e3a"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "sahaaya_network",
+        "front_man": "sahaaya_orchestrator",
+        "aliases": [
+          "sahaaya_network",
+          "sahaaya_orchestrator"
+        ],
+        "url": "sahaaya_network"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_sahaaya_state",
+      "search_agriculture_guidance",
+      "search_government_schemes",
+      "calculate_monthly_budget",
+      "calculate_savings_goal",
+      "estimate_dairy_business_cost",
+      "retrieve_document_checklist",
+      "reset_document_checklist"
+    ]
+  }
+}

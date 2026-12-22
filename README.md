@@ -322,19 +322,22 @@ The project focuses on:
 
 📌 Project Status
 
-Phase 1 (Foundation & Core Website) implemented in `sahaaya-web/`.
+Phase 1 (Foundation & Core Website) and Phase 2 (Open Agentic Web Integration) are implemented locally in `sahaaya-web/`.
 
-- Implemented: Landing page, User Dashboard (with unified search & local activity), Agriculture Assistance, Government Schemes, Financial Intelligence (4 INR calculators), and Document Assistance checklists.
-- Planned for Phase 2: Official Open Agentic Web browser runtime integration (`runtime/`), `.hocon` / `.network.json`, `agent-manifest.json`, and cross-website peer collaboration.
+- **Phase 1 Implemented:** Landing page, User Dashboard (unified search & local activity), Agriculture Assistance, Government Schemes, Financial Intelligence (4 INR calculators), and Document Assistance checklists.
+- **Phase 2 Implemented:** Official Open Agentic Web browser runtime (`sahaaya-web/runtime/`, copied unchanged from `agentic-web` commit `0cd82ff6903be79df42efb6abe1b42741f71594b`), `sahaaya_network.hocon` → `sahaaya_network.network.json` (5 agents + 8 toolbox agents), `agent-manifest.json`, `site-actions.js`, `site.js`, `bridge/bridge-actions.js`, `_headers`, real `TraceBus` execution feed, and verified external peer links (`NetTriage`, `Agent Atlas`).
+- **Pending (Requires Key / Deployment):** Live BYOK LLM conversation with a user-supplied key and public HTTPS deployment.
 
 Run locally from `sahaaya-app`:
 
 ```powershell
 npm test
+npm run network:build
+npm run network:check
 npm run serve
 ```
 
-The deployed application, public network description, external agent integrations, and conformance results will be documented here as Phase 2+ are completed.
+Then open `http://127.0.0.1:8080/` and configure your own LLM provider key under **⚙ AI model settings** if you want to run live agent conversations. See `docs/SECURITY.md` for API key and consent details.
 
 ---
 

@@ -10,11 +10,13 @@
 - `App.page` shared state controller prepared for Phase 2 `site-actions.js` wrapping.
 - Node 22 unit tests (`tests/*.test.mjs`).
 
-## Phase 2: Open Agentic Web Integration (Planned)
-- Copy official `skills/agentify-website/runtime/` into `sahaaya-web/runtime/` unchanged.
-- Implement `site-actions.js`, `site.js`, `sahaaya_network.hocon`, and `agent-manifest.json`.
-- Build `.network.json`, `bridge/`, and `.well-known/` via `build_network.mjs`.
-- Pass `conformance/check_site.mjs` Stage 1 validation.
+## Phase 2: Open Agentic Web Integration (Completed Locally)
+- Official `skills/agentify-website/runtime/` copied into `sahaaya-web/runtime/` unchanged (`LICENSE.txt` preserved).
+- Implemented `site-actions.js`, `site.js`, `css/assistant.css`, `sahaaya_network.hocon`, `agent-manifest.json`, `links.json`, `bridge/bridge-actions.js`, and `_headers`.
+- Built `sahaaya_network.network.json`, `agent-mcp.json`, `.well-known/`, and `bridge/` via official `build_network.mjs`.
+- Verified live external peer compatibility for NetTriage (`https://nettriage.nettriage.workers.dev/net_triage`) and Agent Atlas (`https://agent-atlas-phi.vercel.app/agent_atlas`) via `check_partner.mjs`.
+- Added Phase 2 unit & integration tests (`tests/agentic.test.mjs`) and `docs/SECURITY.md`.
+- Pending external steps (require user API key / hosting approval): real-model BYOK chat run and public HTTPS deployment.
 
 ## Phase 3: Cross-Website Peer Collaboration & Explorer (Planned)
 - Verify and link live external agentic websites from `agentic-web/docs/agentic_websites.md` via `check_partner.mjs`.

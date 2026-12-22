@@ -210,17 +210,68 @@ export class SahaayaPage {
     return { ok: true, itemId, completed: !current, progress };
   }
 
-  resetChecklistCategory(categoryId) {
+  checkResetChecklist(categoryId) {
     const cat = (this.datasets.documents.categories || []).find((c) => c.id === categoryId);
-    if (!cat) return { ok: false, reason: "Category not found." };
+    if (!cat) {
+      return { ok: false, reason: `Document category "${categoryId}" was not found.` };
+    }
+    const progress = computeChecklistProgress(cat, this.state.documents.completed);
+    if (progress.completed === 0) {
+      return { ok: false, reason: `No items are currently checked in "${cat.name}". Nothing to reset.` };
+    }
+    return {
+      ok: true,
+      categoryId: cat.id,
+      categoryName: cat.name,
+      completedCount: progress.completed,
+      totalCount: progress.total,
+    };
+  }
+
+  resetChecklistCategory(categoryId) {
+    const check = this.checkResetChecklist(categoryId);
+    if (!check.ok) return check;
+    const cat = (this.datasets.documents.categories || []).find((c) => c.id === categoryId);
     const next = { ...this.state.documents.completed };
     for (const item of cat.items) {
       delete next[item.id];
     }
     this.state.documents.completed = next;
     writeJson(STORAGE_KEYS.checklist, next);
-    this.version += 1;
-    return { ok: true, progress: computeChecklistProgress(cat, next) };
+    this.recordActivity("Document Assistance", `Reset checklist progress for ${cat.name}`);
+    return { ok: true, categoryId, categoryName: cat.name, progress: computeChecklistProgress(cat, next) };
+  }
+
+  getDocumentChecklist(categoryId) {
+    const categories = this.datasets.documents.categories || [];
+    const target = categoryId
+      ? categories.find((c) => c.id === categoryId)
+      : categories.find((c) => c.id === this.state.documents.selectedCategoryId) || categories[0];
+    if (!target) {
+      return { ok: false, reason: `Document category "${categoryId}" was not found.` };
+    }
+    const progress = computeChecklistProgress(target, this.state.documents.completed);
+    return {
+      ok: true,
+      notice: this.datasets.documents.datasetNotice,
+      category: {
+        id: target.id,
+        name: target.name,
+        description: target.description,
+        items: target.items.map((item) => ({
+          ...item,
+          completed: Boolean(this.state.documents.completed[item.id]),
+        })),
+      },
+      progress,
+    };
+  }
+
+  getPublicLinks() {
+    return [
+      { name: "NetTriage (Connectivity Help)", url: "https://nettriage.nettriage.workers.dev/" },
+      { name: "Agent Atlas (Open Agentic Web Directory)", url: "https://agent-atlas-phi.vercel.app/" },
+    ];
   }
 
   getState() {
@@ -231,6 +282,10 @@ export class SahaayaPage {
       agricultureCount: this.datasets.agriculture.items.length,
       schemesCount: this.datasets.schemes.schemes.length,
       documentCategoriesCount: this.datasets.documents.categories.length,
+      documentCategories: (this.datasets.documents.categories || []).map((c) => ({ id: c.id, name: c.name })),
+      agricultureCategories: this.datasets.agriculture.categories || ["All"],
+      schemeCategories: this.datasets.schemes.categories || ["All"],
+      externalPeers: this.getPublicLinks(),
       ledgerSummary: summarizeIncomeExpense(this.state.finance.ledger),
       recentActivity: this.state.activity,
     });

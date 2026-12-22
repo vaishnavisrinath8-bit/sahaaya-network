@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "sahaaya_network",
+      "front_man": "sahaaya_orchestrator",
+      "aliases": [
+        "sahaaya_network",
+        "sahaaya_orchestrator"
+      ],
+      "url": "sahaaya_network"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

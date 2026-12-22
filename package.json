@@ -5,6 +5,10 @@
   "type": "module",
   "scripts": {
     "test": "node --test \"tests/*.test.mjs\"",
+    "network:build": "node ../agentic-web/skills/agentify-website/scripts/build_network.mjs sahaaya-web/sahaaya_network.hocon --manifest sahaaya-web/agent-manifest.json",
+    "network:check": "node ../agentic-web/skills/agentify-website/scripts/build_network.mjs sahaaya-web/sahaaya_network.hocon --manifest sahaaya-web/agent-manifest.json --check",
+    "partner:check:self": "node ../agentic-web/skills/agentify-website/scripts/check_partner.mjs http://127.0.0.1:8080/sahaaya_network",
+    "conformance:local": "node ../agentic-web/conformance/check_site.mjs http://127.0.0.1:8080/ --local-site",
     "serve": "node ../agentic-web/skills/agentify-website/scripts/serve_site.mjs ./sahaaya-web --port 8080",
     "serve:node": "npx --yes serve ./sahaaya-web -l 8080"
   },
